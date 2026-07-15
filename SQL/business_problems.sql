@@ -1,0 +1,12 @@
+-- Business Problems
+
+-- 1  Which are the Top 10 countries producing Netflix content?
+-- 2  Which are the Top 10 genres available on Netflix?
+-- 3  How has Netflix's content library grown over the years?
+-- 4  Which directors have released at least 5 titles on Netflix?
+-- 5  Which month has the highest number of content additions?
+-- 6  Rank the Top 10 directors based on the number of titles using DENSE_RANK().
+-- 7  Find the longest movie released in each year using ROW_NUMBER().
+-- 8  Calculate the Year-over-Year (YoY) growth of Netflix content using LAG().
+-- 9  For each content rating, identify the country contributing the highest number of titles using PARTITION BY.
+-- 10  Build a Netflix KPI Dashboard using CTEs (Total Titles, Movies, TV Shows, Countries, Genres, Latest Release Year, Average Movie Duration).
