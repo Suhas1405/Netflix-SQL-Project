@@ -141,11 +141,11 @@ The following data cleaning and validation steps were performed before the analy
 1. Clone this repository.
 2. Open MySQL Workbench.
 3. Create a new database.
-4. Execute the `01_database_setup.sql` script to create the table.
+4. Execute the `create_database.sql` script to create the table.
 5. Import the `netflix_titles.csv` dataset.
-6. Run `02_data_exploration.sql`.
-7. Run `03_data_cleaning.sql`.
-8. Execute `04_business_analysis.sql` to perform the analysis.
+6. Run `data_cleaning.sql`.
+7. Run `exploratory_data_analysis.sql`.
+8. Execute `business_solutions.sql` to perform the analysis.
 
 ---
 
