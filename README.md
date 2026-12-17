@@ -1,6 +1,6 @@
-# 🎬 Netflix SQL Data Analysis Project
+# Netflix SQL Data Analysis Project
 
-## 📌 Project Overview
+## Project Overview
 
 This project analyzes the **Netflix Movies and TV Shows** dataset using **MySQL** to extract meaningful business insights. The project covers data exploration, data cleaning, and business analysis using intermediate and advanced SQL concepts.
 
@@ -8,7 +8,7 @@ The objective is to demonstrate practical SQL skills by solving real-world busin
 
 ---
 
-# 🎯 Objectives
+# Objectives
 
 - Explore and understand the Netflix dataset.
 - Clean and validate the data before analysis.
@@ -19,7 +19,7 @@ The objective is to demonstrate practical SQL skills by solving real-world busin
 
 ---
 
-# 🛠️ Tools Used
+# Tools Used
 
 - MySQL 8.0
 - MySQL Workbench
@@ -27,7 +27,7 @@ The objective is to demonstrate practical SQL skills by solving real-world busin
 
 ---
 
-# 📂 Dataset
+# Dataset
 
 **Dataset:** Netflix Movies and TV Shows
 
@@ -35,7 +35,7 @@ The objective is to demonstrate practical SQL skills by solving real-world busin
 
 ---
 
-# 🗂️ Table Schema
+# Table Schema
 
 ```sql
 CREATE TABLE netflix (
@@ -56,7 +56,7 @@ CREATE TABLE netflix (
 
 ---
 
-# 🧹 Data Cleaning
+# Data Cleaning
 
 The following data cleaning and validation steps were performed before the analysis:
 
@@ -69,7 +69,7 @@ The following data cleaning and validation steps were performed before the analy
 
 ---
 
-# 📊 Business Questions Solved
+# Business Questions Solved
 
 1. Which are the Top 10 countries producing Netflix content?
 2. Which are the Top 10 genres available on Netflix?
@@ -84,7 +84,7 @@ The following data cleaning and validation steps were performed before the analy
 
 ---
 
-# 💡 Key Insights
+# Key Insights
 
 - Movies constitute the majority of the Netflix catalog.
 - The United States contributes the highest number of titles.
@@ -96,7 +96,7 @@ The following data cleaning and validation steps were performed before the analy
 
 ---
 
-# 🧠 SQL Concepts Used
+# SQL Concepts Used
 
 ### Basic SQL
 
@@ -136,7 +136,7 @@ The following data cleaning and validation steps were performed before the analy
 
 ---
 
-# 🚀 How to Run
+# How to Run
 
 1. Clone this repository.
 2. Open MySQL Workbench.
@@ -149,7 +149,7 @@ The following data cleaning and validation steps were performed before the analy
 
 ---
 
-# 📈 Future Improvements
+# Future Improvements
 
 - Normalize multi-value columns such as `country`, `director`, and `listed_in`.
 - Create interactive dashboards using Power BI or Tableau.
